@@ -9,12 +9,11 @@
 * [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
 * [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
 
-## 一些小技巧
+## 一些工具用法
 
-* [markdown的一些小用法](https://github.com/daihn/summary/wiki/markdown%E5%B8%B8%E7%94%A8%E5%B0%8F%E6%8A%80%E5%B7%A7)
-* [wiki的一些用法](http://blog.csdn.net/cn_cainiao/article/details/38230531)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
+* [markdown](https://github.com/daihn/summary/wiki/markdown%E5%B8%B8%E7%94%A8%E5%B0%8F%E6%8A%80%E5%B7%A7)
+* [wiki](http://blog.csdn.net/cn_cainiao/article/details/38230531)
+* [WireShark](https://github.com/onevcat/Kingfisher/issues/new)
 
 
 ## 一些好用的代码
