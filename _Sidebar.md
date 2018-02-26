@@ -25,7 +25,7 @@
 
 * [Balabala]
 
-## Information
+## 模板
 
 * [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
     * [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
