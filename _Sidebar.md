@@ -1,6 +1,6 @@
 ## MFC的学习
 
-* [MFC之创建一个窗口]
+* [MFC之创建一个窗口](https://github.com/daihn/summary/wiki/MFC%E5%AD%A6%E4%B9%A0)
 
 ## Migration Guide
 
