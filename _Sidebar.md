@@ -41,6 +41,7 @@
 * [wiki](http://blog.csdn.net/cn_cainiao/article/details/38230531)
 * [WireShark](http://blog.csdn.net/wangjianno2/article/details/52097785)
 * [番茄助手]
+* [git](https://git-scm.com/book/zh/v1/%E8%B5%B7%E6%AD%A5-%E5%AE%89%E8%A3%85-Git)
 
 
 ## 一些好用的代码
