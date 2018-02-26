@@ -6,6 +6,10 @@ IDE：vs2010
 过程：
 - 1.新建一个win32的空项目
 - 2.创建头文件mfc.h mfc.cpp
-- 3.mfc.h 引入头文件<afxwin.h>(afxwin.h是MFC编程的必需文件，其中包含如CString，CEdit类运行所必需的头文件，最好保证该句在头文件首行；它还会调用windows.h，该头文件包含有数据类型的定义、API入口点定义和其它有用的参数信息 )
+- 3.mfc.h 引入头文件<afxwin.h>(afxwin.h是MFC编程的必需文件，会调用windows.h，API入口点定义和其它有用的参数信息 )
+- 4.继承CWndApp,CWndFrame,不并声明一个全局变量app
+- 5.入口函数InitInstance()
+- 6.创建窗口对象，和更新显示
+- 7.
 </br>
 
