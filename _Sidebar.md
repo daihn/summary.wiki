@@ -11,7 +11,7 @@
 
 ## 一些小技巧
 
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
+* [markdown的一些小用法](https://github.com/daihn/summary/wiki/markdown%E5%B8%B8%E7%94%A8%E5%B0%8F%E6%8A%80%E5%B7%A7)
 * [Ask a question](http://stackoverflow.com/search?q=kingfisher)
 * [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
 * [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
