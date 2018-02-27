@@ -1,7 +1,7 @@
 以下为原创代码：
 
 思路：例子：<div>
-\<App\>1\</App\><Size>1000</Size><Color>124</Color><Length></Length>.......
+\<App\>1\</App\>\<Size\>1000\</Size\>\<Color\>124\</Color\>\<Length\>\</Length\>\.......
 </div>
 参数为前置标签。
 步骤：1.找到前置标签的位置。
