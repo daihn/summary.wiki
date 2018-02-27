@@ -3,7 +3,7 @@
 /*-----------------------------------------------------------------------------
 // Function Name : decodeXML
 // Author        : hn.dai
-// Date			 : 2018/2/13
+// Date		 : 2018/2/13
 // Description	 : Decode the XML string
 // Parameters	 : void		
 // Return        : void
