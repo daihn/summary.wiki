@@ -47,7 +47,7 @@
 
 ## 一些好用的代码
 
-* [解析XML字符串]（https://github.com/daihn/summary/wiki/%E8%A7%A3%E6%9E%90XML%E5%AD%97%E7%AC%A6%E4%B8%B2）
+* [解析XML字符串](https://github.com/daihn/summary/wiki/%E8%A7%A3%E6%9E%90XML%E5%AD%97%E7%AC%A6%E4%B8%B2)
 
 ## 工作中一些积累
 
