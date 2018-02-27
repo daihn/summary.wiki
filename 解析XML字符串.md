@@ -53,8 +53,8 @@ string CBoschAutoDiscovery::decodeXML(char *buffer, char *labelHead)
 </pre>
 
 备注：
-优点：只是针对解析xml字符串的。
-缺点：应用场景比较单一，和msxml（微软提供）、markup、TinyXml这三种是没得比的。
+优点：只是针对解析xml字符串的。  
+缺点：应用场景比较单一，和msxml（微软提供）、markup、TinyXml这三种是没得比的。  
 写高大上代码的时候可以使用后三者其一。
 
 
