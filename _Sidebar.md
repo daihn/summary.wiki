@@ -16,7 +16,7 @@
 
 ## Linux
 * [跟风挖坑]
-* [工作中常用命令]
+* 工作中常用命令
     * [grep](https://github.com/daihn/summary/wiki/Grep%E6%8C%87%E4%BB%A4)
 
 
