@@ -37,7 +37,8 @@ void CBoschAutoDiscovery::getNICIPAddress()
 	for(int i=0;i < 1000; i++)
 	{
 		p = inet_ntoa (* ((struct in_addr *)(phostinfo->h_addr_list[i])) ); 
-
+                
+                // 判断是否为最后一个ip地址
 		if(phostinfo->h_addr_list[i]+phostinfo->h_length>=phostinfo->h_name)
 		{
 			break;
