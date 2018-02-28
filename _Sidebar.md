@@ -57,6 +57,7 @@
 ## 一些好用的代码
 
 * [解析XML字符串](https://github.com/daihn/summary/wiki/%E8%A7%A3%E6%9E%90XML%E5%AD%97%E7%AC%A6%E4%B8%B2)
+* [获取本机IP地址](https://github.com/daihn/summary/wiki/%E8%8E%B7%E5%8F%96%E6%9C%AC%E6%9C%BAIP%E5%9C%B0%E5%9D%80)
 
 ## 工作中一些积累
 
