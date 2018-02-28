@@ -11,12 +11,10 @@
 * [挖坑]
 
 ## C++
-* [准备以后日常挖坑]
 * 工作中常遇到的问题
   * [静态方法和this](https://github.com/daihn/summary/wiki/C--%E4%B8%AD%E9%9D%99%E6%80%81%E6%96%B9%E6%B3%95%E4%B8%AD%E4%B8%8D%E8%83%BD%E4%BD%BF%E7%94%A8this%EF%BC%8Csuper%E5%85%B3%E9%94%AE%E5%AD%97)
 
 ## Linux
-* [跟风挖坑]
 * 工作中常用命令
     * [grep](https://github.com/daihn/summary/wiki/Grep%E6%8C%87%E4%BB%A4)
 
