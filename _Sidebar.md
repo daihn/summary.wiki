@@ -60,7 +60,7 @@
 
 ## 工作中一些积累
 
-* [网络7层协议]
+* [网络7层协议](http://blog.csdn.net/http_cnxm/article/details/79252242)
 * [onvif]
 * [git指令](https://www.cnblogs.com/zhangqie/p/7460689.html)
 * [wiki中markdown语法]
