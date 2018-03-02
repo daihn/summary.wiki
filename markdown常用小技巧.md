@@ -13,3 +13,11 @@
 
 4.网址引用
 <href></href>
+
+5.表格的创建
+
+| Name | Academy | score |  
+| - | :-: | -: |  
+| Harry Potter | Gryffindor| 90 |  
+| Hermione Granger | Gryffindor | 100 |  
+| Draco Malfoy | Slytherin | 90 |
