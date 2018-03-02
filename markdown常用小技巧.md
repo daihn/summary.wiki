@@ -6,13 +6,13 @@
 [//]: #asdkasldjslakdj (This may be the most platform independent comment)
 
 2.段落
-<br></br>
+\<br\>\</br\>
 
 3.代码
-<pre></pre>
+\<pre\>\</pre\>
 
 4.网址引用
-<href></href>
+\<href\>\</href\>
 
 5.表格的创建
 
