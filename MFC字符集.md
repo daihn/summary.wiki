@@ -4,6 +4,7 @@
 
 - 2.TEXT做了自适应编码转换，所以一般使用TEXT做输出
 
+***
 代码：
 - mfc.h
 <pre>
@@ -26,7 +27,7 @@ public:
 };
 </pre>
 
-
+---
 
 - mfc.cpp
 <pre>
@@ -122,3 +123,7 @@ void MyFrame::OnPaint()
 	dc.TextOutW( 700, 300, str006.c_str());
 }
 </pre>
+
+
+---
+
